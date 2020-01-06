@@ -10,6 +10,14 @@ Um zu hohe Luftfeuchtigkeit und Schimmel zu verhindern, sollte man regelmäßig 
 Ein Fenster oder eine Tür kann mithilfe eines Motors geöffnet oder geschlossen werden. Dafür muss die Klinke allerdings offen sein.
 
 Vorteil: Einfachheit des Systems
+
 Nachteil: Einbruchsichrheit auf den niederen Stockwerken
 
-**
+
+
+**Steuerung per Telegram**
+
+Der Fensteröffner ist dank der WLAN Funktionalität des ESP32 über einen Telegram bot zu erreichen. Mithilfe von `/befehl` Befehlen können Daten abgerufen werden, wie zum Beispiel `/data`. Dieser Befehl fragt die Sensordaten an, und gibt die Temperatur und Luftfeuchtigkeit aus.
+Mithilfe von `/help` im Telegram Bot können weitere mögliche Befehle angezeigt werden.
+
+![](https://i.imgur.com/lYejcsx.png)
