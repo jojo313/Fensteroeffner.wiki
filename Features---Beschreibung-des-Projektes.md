@@ -7,7 +7,7 @@ Um zu hohe Luftfeuchtigkeit und Schimmel zu verhindern, sollte man regelmäßig 
 
 # Features:
 
-## **Öffnung des Fensters**
+## Öffnung des Fensters
 Ein Fenster oder eine Tür kann mithilfe eines Motors geöffnet oder geschlossen werden. Dafür muss die Klinke allerdings offen sein.
 
 Vorteil: Einfachheit des Systems
